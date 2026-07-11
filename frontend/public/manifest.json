@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "BurgerPrints Agent",
+  "version": "0.1.0",
+  "description": "Chat with the BurgerPrints POD catalog AI agent — opens in the Side Panel.",
+  "action": {
+    "default_title": "Open BurgerPrints Agent"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["sidePanel", "identity"],
+  "host_permissions": [
+    "https://burgerprint.vocatee.com/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ]
+}
